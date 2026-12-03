@@ -2,7 +2,7 @@
 
 CMPSC 448 final project.
 
-Team: Junbo Zhao (team leader, jzz5658@psu.edu), Canyi Cheng (cvc6413@psu.edu), Yehe Cui (yfc5461@psu.edu)
+Team: Junbo Zhao (team leader, jzz5658@psu.edu), Canyi Chen (cvc6413@psu.edu), Yehe Cui (yfc5461@psu.edu)
 
 ## What it does
 
