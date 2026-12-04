@@ -65,4 +65,4 @@ If a run stops (free quota, Colab disconnecting), run the same command again and
 continues where it left off.
 
 Note: this runs code written by an LLM on your machine. It runs in a separate process
-with a timeout, but this is not a real sandbox, so running it on Colab is the safest.
+with a timeout, but it is not a real sandbox, so running it on Colab is the safest.
